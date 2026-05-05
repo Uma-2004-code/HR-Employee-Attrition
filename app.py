@@ -6,8 +6,7 @@ from sklearn.preprocessing import LabelEncoder
 st.title("💼 HR Attrition Prediction (Live Model)")
 
 # ---------------- LOAD DATA ----------------
-df = pd.read_csv(r"C:\Users\Chaithra P\Downloads\HR-Employee-Attrition.csv")
-
+df = pd.read_csv("HR-Employee-Attrition.csv")
 # ---------------- PREPROCESS ----------------
 df['Attrition'] = df['Attrition'].map({'Yes':1, 'No':0})
 
